@@ -3,6 +3,8 @@
 A browser-based 3D store and building planner with floorplan import, Feng Shui guidance and visitor traffic simulation.
 
 Live site: 
+Video Link: 
+
 <img width="954" height="465" alt="image" src="https://github.com/user-attachments/assets/56a20cdc-7336-4a2f-b55c-055afefe0ccb" />
 
 CONTENTS
