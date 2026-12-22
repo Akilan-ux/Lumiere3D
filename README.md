@@ -1,5 +1,5 @@
 # LUMIERE3D STUDIO
-================
+
 A browser-based 3D store and building planner with floorplan import, Feng Shui guidance and visitor traffic simulation.
 
 Live site: 
